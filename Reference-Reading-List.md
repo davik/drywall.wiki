@@ -13,4 +13,7 @@ This wiki page is created by the creator of Drywall, it talks about how the User
 
 ### 4. Basic Javascript
 * [The good parts](http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf) This book doesn't provide basic irritating details which we already know from C and Java. It just talks about the things we need. Objects and Functions.
-* 
+* [CallBack](http://callbackhell.com/) For better understanding of Callback, Nodejs uses the concept of callback extensively, it is better to understand this concept before starting.
+
+### 5. [Mongoose](http://mongoosejs.com/docs/guide.html)
+ We use mongoose to talk to MongoDB. This page will help to get going.
